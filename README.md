@@ -1,6 +1,6 @@
 # Hi, I'm Manar 
 
-###  AI & Data Science Graduate | Machine Learning | Artificial Intelligence
+###  AI & Data Science Graduate 
 
 I recently graduated with a **Master's degree in Artificial Intelligence and Data Science**.
 
