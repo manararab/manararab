@@ -94,5 +94,5 @@ Master's research project focused on evaluating **Identity-Based Encryption (IBE
 
 ##  Contact
 
-* 💼 [LinkedIn](https://www.linkedin.com/in/faten-arab-4b7340393/)
-* 📧 **[manararab5.1@gmail.com](mailto:manararab5.1@gmail.com)**
+*  LinkedIn: www.linkedin.com/in/faten-arab-4b7340393
+*  **[manararab5.1@gmail.com](mailto:manararab5.1@gmail.com)**
