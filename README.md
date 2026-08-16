@@ -1,50 +1,47 @@
 # Hi, I'm Manar 
 
-###  AI & Data Science Graduate
+###  AI & Data Science Graduate | Machine Learning | Artificial Intelligence
 
-Master's graduate in **Artificial Intelligence and Data Science**, with an interest in **Machine Learning, Data Science, and Artificial Intelligence**.
+I recently graduated with a **Master's degree in Artificial Intelligence and Data Science**.
 
-I enjoy working on data-driven projects, developing machine learning models, analyzing complex datasets, and exploring practical AI solutions.
+I'm interested in **Machine Learning, Data Science, Deep Learning, and AI applications**. I enjoy turning data and ideas into practical solutions and continuously developing my technical skills through personal and research projects.
 
-
+---
 
 ##  Research Experience
 
-### A Multi-Scenario Comparative Study of Identity-Based and Threshold Cryptography Schemes
+### Multi-Scenario Comparative Study of Identity-Based and Threshold Cryptography Schemes
 
 **Research Project — University of Oum El Bouaghi, Algeria**
 
 Research work conducted in collaboration with the **Research Laboratory on Computer Science's Complex Systems (ReLaCS²)**.
 
-The study focuses on the evaluation and comparison of **Identity-Based Encryption (IBE)** and **Threshold IBE** Key Management Systems in **Mobile Ad Hoc Networks (MANETs)** using **OMNeT++/INET** simulations.
+The research focuses on the evaluation and comparison of **Identity-Based Encryption (IBE)** and **Threshold IBE** Key Management Systems in **Mobile Ad Hoc Networks (MANETs)** using **OMNeT++/INET** simulations.
 
-The work involved:
+**Main contributions:**
 
-* Designing and evaluating multiple simulation scenarios
-* Comparing centralized IBE and distributed Threshold IBE approaches
-* Analyzing Key Freshness, Secure Connectivity, and Key Establishment Latency
-* Performing experimental analysis using Python
-* Studying the impact of network density, mobility, and threshold parameters
+* Designed and evaluated multiple simulation scenarios
+* Compared centralized IBE and distributed Threshold IBE approaches
+* Analyzed Key Freshness, Secure Connectivity, and Key Establishment Latency
+* Performed experimental analysis using Python
+* Studied the impact of network density, mobility, and threshold parameters
 
  **Scientific Article:**
-*A Multi-Scenario Comparative Study of Identity-Based and Threshold Cryptography Schemes*
+*Multi-Scenario Comparative Study of Identity-Based and Threshold Cryptography Schemes*
 
  **Status:** Manuscript prepared for publication
 
-> Due to research and laboratory confidentiality, the implementation, datasets, and detailed experimental results are not publicly available.
-
----
 
 ##  Technical Skills
 
-### Programming
+**Programming**
 
 * Python
 * SQL
 * C++
 * Java
 
-### Data Science & Machine Learning
+**Data Science & Machine Learning**
 
 * Pandas
 * NumPy
@@ -53,46 +50,55 @@ The work involved:
 * Data Visualization
 * Machine Learning
 
-### Deep Learning & AI
+**Deep Learning & AI**
 
 * TensorFlow
 * PyTorch
 * Neural Networks
 
-### Tools & Technologies
+**Tools & Technologies**
 
 * Git & GitHub
 * OMNeT++ / INET
 * Jupyter Notebook
 
+---
 
+##  Projects
 
-##  Featured Projects
+###  Key Management Systems in MANETs
 
-### Key Management Systems in MANETs
+*Master's Research Project*
 
-Master's research project focused on evaluating **Identity-Based Encryption (IBE)** and **Threshold IBE** approaches for Mobile Ad Hoc Networks.
+Comparative study of **IBE and Threshold IBE** approaches for secure key management in Mobile Ad Hoc Networks.
 
-* Network simulation using **OMNeT++ / INET**
-* Performance evaluation under different network densities and mobility speeds
-* Experimental analysis using **Python**
-* Evaluation of Key Freshness, Secure Connectivity, and Key Establishment Latency
+**Technologies:** OMNeT++ / INET, Python
 
-*Implementation and detailed results are not publicly available due to research confidentiality.*
+> Implementation and detailed experimental results are not publicly available due to research confidentiality.
 
+###  Check-SF — Mobile Application for Midwifery Students
 
+*Android Studio | 2025*
 
-## Currently Building
+Developed a static mobile application designed for **midwifery students**.
 
-* Machine Learning projects
-* Data Science projects
-* AI applications
-* End-to-end data-driven solutions
-* Practical projects to strengthen my professional portfolio
+**Technologies:** Android Studio, Java
 
 ---
 
-##  Contact
+##  Currently Building
 
-*  LinkedIn: www.linkedin.com/in/faten-arab-4b7340393
+I'm currently working on personal AI projects, including:
+
+*  AI & LLM applications
+*  AI-powered document assistants
+*  NLP projects
+*  Data Science & Machine Learning projects
+
+---
+
+## Let's Connect
+
+* LinkedIn :www.linkedin.com/in/faten-arab-4b7340393
+
 *  **[manararab5.1@gmail.com](mailto:manararab5.1@gmail.com)**
