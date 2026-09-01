@@ -2,7 +2,7 @@
 
 ###  AI & Data Science Graduate 
 
-I recently graduated with a **Master's degree in Artificial Intelligence and Data Science**.
+I  graduated with a **Master's degree in Artificial Intelligence and Data Science**.
 
 I'm interested in **Machine Learning, Data Science, Deep Learning, and AI applications**. I enjoy turning data and ideas into practical solutions and continuously developing my technical skills through personal and research projects.
 
@@ -100,5 +100,5 @@ I'm currently working on personal AI projects, including:
 ## Let's Connect
 
 * LinkedIn :www.linkedin.com/in/faten-arab-4b7340393
+* uowork : https://www.upwork.com/freelancers/~01125ab21fe45d3bf7?mp_source=share
 
-*  **[manararab5.1@gmail.com](mailto:manararab5.1@gmail.com)**
